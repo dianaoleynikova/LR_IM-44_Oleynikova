@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР №4 — JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Лабораторна робота №4</h1>
+    <p>Основи JavaScript. Шаблонні рядки. Масиви. Функції.<br>
+       Олєйнікова Діана, ІМ-44, № 19 за списком (варіант 9)</p>
+    <p class="note">Результати виводяться у вкладку <b>Console</b> (F12 / Cmd+Option+J).</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Завдання 1–8</h2>
+      <div class="buttons">
+        <button type="button" data-task="1">Запустити завдання 1</button>
+        <button type="button" data-task="2">Запустити завдання 2</button>
+        <button type="button" data-task="3">Запустити завдання 3</button>
+        <button type="button" data-task="4">Запустити завдання 4</button>
+        <button type="button" data-task="5">Запустити завдання 5</button>
+        <button type="button" data-task="6">Запустити завдання 6</button>
+        <button type="button" data-task="7">Запустити завдання 7</button>
+        <button type="button" data-task="8">Запустити завдання 8</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Завдання 9. Підказка при введенні</h2>
+      <label for="hint-input">Почніть вводити слово (наприклад, «Ja»):</label>
+      <div class="hint-box">
+        <input type="text" id="hint-input" autocomplete="off" placeholder="Введіть текст">
+        <ul id="hint-list" hidden></ul>
+      </div>
+
+      <label for="hint-new">Додати слово до списку підказок:</label>
+      <div class="row">
+        <input type="text" id="hint-new" placeholder="Нове слово">
+        <button type="button" id="hint-add">Додати</button>
+      </div>
+      <p id="hint-msg" class="note" role="status"></p>
+      <p><b>Список підказок:</b> <span id="hint-words"></span></p>
+    </section>
+    <section>
+      <h2>ЛР №5. Завдання 1.7.6 — поле введення</h2>
+      <p class="note">Результати ЛР №5 виводяться у Console одразу після відкриття сторінки.</p>
+      <label for="text-input">Введіть текст:</label>
+      <div class="row">
+        <input type="text" id="text-input" placeholder="Текст">
+        <button type="button" id="show-btn">Показати</button>
+      </div>
+      <p id="input-out" role="status"></p>
+    </section>
+  </main>
+
+  <script src="js/lesson-4.js"></script>
+  <script src="js/lesson-5.js"></script>
+</body>
+</html>
